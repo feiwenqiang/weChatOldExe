@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 259067264,
         "digest": "sha256:926175b164f4b3424b7e0d79b98f0af07a400955cca58008264da10513214ff3",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-17T13:57:29Z",
         "updated_at": "2026-12-17T13:57:41Z",
         "browser_download_url": "https://github.com/feiwenqiang/weChatOldExe/releases/download/v4.2.1.56/WeChatSetup-4.2.1.56.exe"
